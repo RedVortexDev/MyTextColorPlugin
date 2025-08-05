@@ -1,0 +1,5 @@
+name: MyTextColor
+version: '1.0'
+main: red.vortx.textcolorplugin.TextColorPlugin
+api-version: '1.21'
+authors: [ RedVortex ]
